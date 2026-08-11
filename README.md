@@ -1,6 +1,8 @@
 # MediaSphere
 
 test by kassem
+wassaup niggas
+adskolifhv;kuadshguk;h'
 MediaSphere is a dark, responsive social entertainment tracker for movies, TV series, and games. It combines one canonical media catalog with personal libraries, ratings, reviews, progress, lists, follows, activity, search, and moderated submissions.
 
 ## Architecture
