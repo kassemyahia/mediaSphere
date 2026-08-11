@@ -1,0 +1,1 @@
+<Project Sdk="Microsoft.NET.Sdk"><ItemGroup><ProjectReference Include="../MediaSphere.Domain/MediaSphere.Domain.csproj" /></ItemGroup></Project>
